@@ -1,16 +1,15 @@
-## Hi there 👋
+### Francesco "0day" Cavallaro (`HexReaper`)
 
-<!--
-**Francesco0DayCavallaro/Francesco0DayCavallaro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Independent security researcher, reverse engineer, and bare-metal tinkerer based in Italy.
 
-Here are some ideas to get you started:
+* **Vulnerability Research & RE:** FreeBSD / Orbis OS kernel and driver auditing, memory corruption, static/dynamic binary analysis (`Ghidra`, `LLVM/Clang`, `C/C++`).
+* **Systems & Tooling:** Linux administration, self-hosted infrastructure, Zero Trust networking, and lightweight system utilities (`PowerShell`, `Python`, `Bash`).
+* **Hardware & Embedded:** Microcontroller prototyping (`ESP32`, `RP2040`), RF/RFID interfaces, and custom hardware setups.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+#### Links & Advisories
+
+* **HackerOne:** https://hackerone.com/thecbreaper
+* **Web:** https://hexreaper.pages.dev
+* **Audio / Music:** https://craveblood.it
