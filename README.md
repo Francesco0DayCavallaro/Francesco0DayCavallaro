@@ -39,4 +39,3 @@ For security inquiries or vulnerability disclosure discussions, reach out via Ha
 
 * **HackerOne:** https://hackerone.com/thecbreaper
 * **Music / Audio:** https://craveblood.it
-* **Instagram:** https://instagram.com/0zer0day_
