@@ -33,7 +33,7 @@ Independent security researcher, reverse engineer, and bare-metal systems tinker
 
 For security inquiries or vulnerability disclosure discussions, reach out via HackerOne or through the contact endpoints listed on my personal domain. All findings follow strict responsible disclosure timelines.
 
----
+----
 
 #### Links & Profiles
 
