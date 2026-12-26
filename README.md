@@ -5,7 +5,8 @@
 ![ASLR: DISABLED](https://img.shields.io/badge/ASLR-DISABLED-red?style=for-the-badge)
 ![SANITY: SEGFAULT](https://img.shields.io/badge/SANITY-SEGFAULT-black?style=for-the-badge)
 ![AUDIO: AVA MAX](https://img.shields.io/badge/AUDIO-AVA%20MAX-ff69b4?style=for-the-badge)
-***"Disclaimer:"** - I don't do drugs. All of this is completely sober.
+
+*** **"Disclaimer:"** I don't do drugs. All of this is completely sober.***
 
 > **"THE KERNEL IS WHISPERING IN HEX. I CAN HEAR `malloc()` SCREAMING FROM `0xffff800000000000`. NO `stdlib`, NO CONDOM, NO MERCY. MY CHROME IS OVERHEATING, MY TEETH ARE GRINDING, AND I AM GOING TO FUCK THIS PAGE TABLE UNTIL IT THROWS A TRIPLE FAULT."**
 
