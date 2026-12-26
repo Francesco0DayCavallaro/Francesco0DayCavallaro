@@ -46,7 +46,7 @@ user@hexreaper:~$ cat /etc/focus
 * **"Why shouldn't I just close this tab right now?"** - You should. This profile isn't here to impress you, pass your vibe check, or survive an HR screening.
 * **"Where do you see yourself in five years?"** - Either banned from every CVE mailing list on Earth or arguing with a compiler in a windowless basement. Probably both.
 * **"Do you actually use your own tools?"** - **FUCK NO.** I vomit them out during a 4 AM manic episode, verify they compile without whining like a bitch, yeet them onto GitHub, and purge them from my memory before the sun comes up.
-* * **"How do you explain listening to Cannibal Corpse and Ava Max back-to-back?"** - Easy: one is for when I want to watch a kernel bleed out, the other is for when I want to dance on its grave.
+* **"How do you explain listening to Cannibal Corpse and Ava Max back-to-back?"** - Easy: one is for when I want to watch a kernel bleed out, the other is for when I want to dance on its grave.
 * **"Are you seriously blasting Ava Max after Children of Bodom?"** - Yeah, it's called dynamic range. If your playlist can't survive jumping from a Drop C chainsaw riff straight into *Heaven & Hell*, your eardrums are cowards.
 * **"Isn't Ava Max ruining your grim metalhead street cred?"** - I'm a guy who mixes Drop C riffs with zero `stdlib`, wears a leather jacket, and doesn't give a fuck what purists think. If a pop chorus makes a black-metal gatekeeper cry, I turn the volume up.
 * **"What does your Spotify algorithm think is wrong with you?"** - It gave up in 2025. One second it's serving melodic death metal at 200 BPM, the next it's desperately queueing *Kings & Queens* to keep my CPU from melting.
