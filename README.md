@@ -7,7 +7,6 @@
 ![AUDIO: AVA MAX](https://img.shields.io/badge/AUDIO-AVA%20MAX-ff69b4?style=for-the-badge)
 
 
-# **DISCLAIMER: I don't do drugs. All of this is completely sober.**
 
 
 > **"THE KERNEL IS WHISPERING IN HEX. I CAN HEAR `malloc()` SCREAMING FROM `0xffff800000000000`. NO `stdlib`, NO CONDOM, NO MERCY. MY CHROME IS OVERHEATING, MY TEETH ARE GRINDING, AND I AM GOING TO FUCK THIS PAGE TABLE UNTIL IT THROWS A TRIPLE FAULT."**
@@ -46,6 +45,7 @@ user@hexreaper:~$ cat /etc/focus
 
 ## Known Issues & FAQ (Shut Up and Read)
 
+* **"Are you on drugs?"** - No. I don't do drugs, I don't drink, and I don't even touch soda. This is 100% raw, unfiltered, organic brain damage running on spite and Ava Max.
 * **"Why Ava Max on a kernel-exploitation profile?"** - Because blasting *Sweet but Psycho* straight into my skull while watching a corrupted kernel heap implode is the only thing keeping me from throwing my monitor through the drywall.
 * **"Why shouldn't I just close this tab right now?"** - You should. This profile isn't here to impress you, pass your vibe check, or survive an HR screening.
 * **"Where do you see yourself in five years?"** - Either banned from every CVE mailing list on Earth or arguing with a compiler in a windowless basement. Probably both.
