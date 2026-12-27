@@ -5,7 +5,7 @@
 ![ASLR: DISABLED](https://img.shields.io/badge/ASLR-DISABLED-red?style=for-the-badge)
 ![SANITY: SEGFAULT](https://img.shields.io/badge/SANITY-SEGFAULT-black?style=for-the-badge)
 ![AUDIO: AVA MAX](https://img.shields.io/badge/AUDIO-AVA%20MAX-ff69b4?style=for-the-badge)
-![HUMANITY: ALLERGY MAX](https://img.shields.io/badge/ASLR-DISABLED-red?style=for-the-badge)
+![HUMANITY: ALLERGY MAX](https://img.shields.io/badge/HUMANITY?-ALLERGY MAX-red?style=for-the-badge)
 
 
 
