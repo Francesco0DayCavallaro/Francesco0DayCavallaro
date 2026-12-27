@@ -54,6 +54,8 @@ user@hexreaper:~$ cat /etc/focus
 * **"Are you seriously blasting Ava Max after Children of Bodom?"** - Yeah, it's called dynamic range. If your playlist can't survive jumping from a Drop C chainsaw riff straight into *Heaven & Hell*, your eardrums are cowards.
 * **"Isn't Ava Max ruining your grim metalhead street cred?"** - I'm a guy who mixes Drop C riffs with zero `stdlib`, wears a leather jacket, and doesn't give a fuck what purists think. If a pop chorus makes a black-metal gatekeeper cry, I turn the volume up.
 * **"What does your Spotify algorithm think is wrong with you?"** - It gave up in 2025. One second it's serving melodic death metal at 200 BPM, the next it's desperately queueing *Kings & Queens* to keep my CPU from melting.
+* **"Do you use Git?"** - No. I drag and drop files directly into the browser like God intended.
+* **"What's your disaster recovery plan?"** - `Ctrl+Z` in Windows Notepad and pray I didn't close the window yet.
 * **"Is Ava Max metal?"** - She has been for two weeks now. *Skin in the Game* (shit metal edition) drops February 16, 2027 on *Return of the Reaper*.
 * **"Do you actually respect metalheads who refuse to listen to pop?"** - No. Imagine letting strangers on Reddit decide what frequencies are allowed to hit your headphones while you stare at hex dumps at 4 AM.
 * **"Are you a musician?"** - No. I don't play live, I don't do open mics, and I don't care about your band. I just mix chainsaw Drop C riffs in a dark room until my ears ring.
